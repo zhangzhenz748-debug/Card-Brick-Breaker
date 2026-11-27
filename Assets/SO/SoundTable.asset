@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: SoundTable
+  m_EditorClassIdentifier: Assembly-CSharp::SoundTable
+  sfx:
+  - id: 0
+    clip: {fileID: 8300000, guid: f1d0cbd0d8ebe4644a8650c751a051d4, type: 3}
+    volume: 0.5
+    pitch: 0
+    pitchRandom: 0
+  - id: 1
+    clip: {fileID: 8300000, guid: 51cbfbbfe2af5e44ba6ab17ae93e855b, type: 3}
+    volume: 0.5
+    pitch: 0
+    pitchRandom: 0
+  - id: 2
+    clip: {fileID: 8300000, guid: 251d669b6479e81488953af730a88a8c, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 3
+    clip: {fileID: 8300000, guid: 143dc45ab8c45254fb41337b179c7b26, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 4
+    clip: {fileID: 8300000, guid: 73ce5ace963d6ab4e80b56b545aa3aa3, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 5
+    clip: {fileID: 8300000, guid: 88287d2ab4408914983e83a8bced14a0, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 6
+    clip: {fileID: 8300000, guid: 289da86d3ea577144b09cdc76afdc32b, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 7
+    clip: {fileID: 8300000, guid: 533d71f7ceb708043b17722993c5632c, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 8
+    clip: {fileID: 8300000, guid: 11b17c9f1a3f89f49a975abaa6f092c0, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  - id: 9
+    clip: {fileID: 8300000, guid: 3918d422b723e7840b86355f0f1b5c0d, type: 3}
+    volume: 0.5
+    pitch: 1
+    pitchRandom: 0
+  bgm: {fileID: 8300000, guid: 4b395f2b2e4538746ab085c948f1f358, type: 3}
