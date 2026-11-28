@@ -14,14 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   blockDatas:
   - ID: 1
-    sprite: {fileID: -314926249, guid: b70c41bf1a643734f904f14339c8d4a7, type: 3}
+    sprite: {fileID: -549557050, guid: a5b7b0cec2b62694492e45f2029959d5, type: 3}
     type: 0
+    controller: {fileID: 22100000, guid: 1362f26ee2ae4bd47a8ae328d224713c, type: 2}
   - ID: 2
-    sprite: {fileID: -1940590955, guid: b70c41bf1a643734f904f14339c8d4a7, type: 3}
+    sprite: {fileID: -1846007675, guid: a5b7b0cec2b62694492e45f2029959d5, type: 3}
     type: 1
+    controller: {fileID: 22100000, guid: fec2193717937b44b86792ce4fec0256, type: 2}
   - ID: 3
-    sprite: {fileID: 1211414455, guid: b70c41bf1a643734f904f14339c8d4a7, type: 3}
+    sprite: {fileID: 1998645870, guid: a5b7b0cec2b62694492e45f2029959d5, type: 3}
     type: 2
+    controller: {fileID: 22100000, guid: e128a43f222ba174bb3f5bd1a9cb7a59, type: 2}
   - ID: 4
-    sprite: {fileID: -412782685, guid: b70c41bf1a643734f904f14339c8d4a7, type: 3}
+    sprite: {fileID: -1397831185, guid: a5b7b0cec2b62694492e45f2029959d5, type: 3}
     type: 3
+    controller: {fileID: 22100000, guid: 1f5b34c2e65ede3498a1415318e89809, type: 2}

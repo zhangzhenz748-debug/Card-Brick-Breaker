@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: b70c41bf1a643734f904f14339c8d4a7
+guid: a5b7b0cec2b62694492e45f2029959d5
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u82B1\u8272_0"
+      name: UI 1_0
       rect:
         serializedVersion: 2
-        x: 78
-        y: 553
-        width: 388
-        height: 384
+        x: 1
+        y: 145
+        width: 46
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9f3221defeb7f1b42b506b5b5ace3493
-      internalID: -1940590955
+      spriteID: 414e19a5295a9e64d91110d984668433
+      internalID: -1397831185
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "\u82B1\u8272_1"
+      name: UI 1_1
       rect:
         serializedVersion: 2
-        x: 557
-        y: 552
-        width: 389
-        height: 361
+        x: 1
+        y: 97
+        width: 46
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6218d0e726c4dfd47b4288d987ef4a71
-      internalID: -314926249
+      spriteID: f34ffa0a4adebed438439811ecd3f919
+      internalID: -549557050
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "\u82B1\u8272_2"
+      name: UI 1_2
       rect:
         serializedVersion: 2
-        x: 79
-        y: 91
-        width: 386
-        height: 392
+        x: 1
+        y: 49
+        width: 46
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,20 +166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 603bf06f984cf404db2164dfd43ad729
-      internalID: -412782685
+      spriteID: 875d14455b9419749af2da045e8b7593
+      internalID: -1846007675
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "\u82B1\u8272_3"
+      name: UI 1_3
       rect:
         serializedVersion: 2
-        x: 555
-        y: 87
-        width: 393
-        height: 395
+        x: 1
+        y: 1
+        width: 46
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,8 +187,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d5bbbac4c1b02874d8f300c9b40aad29
-      internalID: 1211414455
+      spriteID: 1eb937d2189272e48b5b8e86a996532b
+      internalID: 1998645870
       vertices: []
       indices: 
       edges: []
@@ -196,7 +196,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 4b20d7d94a58bd64ab7e4dc5bbf96bb4
     internalID: 0
     vertices: []
     indices: 
@@ -204,10 +204,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      "\u82B1\u8272_0": -1940590955
-      "\u82B1\u8272_1": -314926249
-      "\u82B1\u8272_2": -412782685
-      "\u82B1\u8272_3": 1211414455
+      UI 1_0: -1397831185
+      UI 1_1: -549557050
+      UI 1_2: -1846007675
+      UI 1_3: 1998645870
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

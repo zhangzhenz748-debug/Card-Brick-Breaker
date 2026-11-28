@@ -7,7 +7,7 @@ using DG.Tweening;
 
 public class Card : MonoBehaviour, IPointerClickHandler
 {
-    public Text text;
+    //public Text text;
     public Image image;
     public Text Damage;//伤害数值显示
 
@@ -20,11 +20,9 @@ public class Card : MonoBehaviour, IPointerClickHandler
         if (data != null)
         {
             if (image != null) image.sprite = data.sprite;
-            if (text != null)
+            if (Damage != null)
             {
-                text.text = data.Data;
                 Damage.text = data.Data;
-                text.color = HandEvaluatorUI.Instance.GetColor(data.type);
             }
         }
         isSelected = false;
@@ -34,7 +32,7 @@ public class Card : MonoBehaviour, IPointerClickHandler
     {
         isSelected = false;
         transform.localScale = Vector3.one;
-        gameObject.GetComponent<Image>().color=Color.white;
+        image.color = Color.white;
     }
     public void DamageScale()
     {
@@ -51,7 +49,11 @@ public class Card : MonoBehaviour, IPointerClickHandler
     public void SetSelected(bool value)
     {
         //变灰
-        gameObject.GetComponent<Image>().color=Color.blue;
+        isSelected = false;
+        image.color = new Color(0.748f,0.748f,0.748f);
+        var rt = (RectTransform)transform;
+        rt.DOAnchorPosY(rt.anchoredPosition.y + (isSelected ? 10f : -10f), 0.15f)
+          .SetEase(Ease.OutQuad);
         // 位置由 CardManager 的 RelayoutHand 统一收回，这里不改坐标
     }
     public void OnPointerClick(PointerEventData eventData)
